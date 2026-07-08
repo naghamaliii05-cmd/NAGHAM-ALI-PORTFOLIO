@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nagham Ali — Sports Data Analyst. Dashboards, Python, SQL, and performance analytics.">
+  <meta name="author" content="Nagham Ali">
+  <title>Nagham Ali | Data Analyst</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== PAGE LOADER ==================== -->
+  <div id="page-loader" class="page-loader" role="status" aria-live="polite" aria-label="Loading portfolio">
+    <div class="loader-inner">
+      <div class="loader-orbit"></div>
+      <p class="loader-label">Loading Portfolio</p>
+    </div>
+  </div>
+
+  <!-- ==================== PARTICLE CANVAS ==================== -->
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ==================== MOUSE GLOW ==================== -->
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ==================== SPORTS BALLS BACKGROUND ==================== -->
+  <div class="sports-bg" aria-hidden="true">
+    <div class="sport-ball ball-football" data-speed="1"><i class="fas fa-futbol"></i></div>
+    <div class="sport-ball ball-basketball" data-speed="1.3"><i class="fas fa-basketball-ball"></i></div>
+    <div class="sport-ball ball-tennis" data-speed="0.9"><i class="fas fa-baseball-ball"></i></div>
+    <div class="sport-ball ball-volleyball" data-speed="1.1"><i class="fas fa-volleyball-ball"></i></div>
+    <div class="sport-ball ball-football ball-sm" data-speed="1.5"><i class="fas fa-futbol"></i></div>
+    <div class="sport-ball ball-basketball ball-sm" data-speed="0.8"><i class="fas fa-basketball-ball"></i></div>
+    <div class="sport-ball ball-tennis ball-sm" data-speed="1.2"><i class="fas fa-baseball-ball"></i></div>
+    <div class="sport-ball ball-volleyball ball-sm" data-speed="1.4"><i class="fas fa-volleyball-ball"></i></div>
+  </div>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="header" id="header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="nav-brand" aria-label="Nagham Ali Home">
+        <span class="brand-icon">NA</span>
+        <span class="brand-name">Nagham Ali</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#feedback" class="nav-link" data-section="feedback">Feedback</a></li>
+        <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ==================== HERO ==================== -->
+    <section id="home" class="section hero" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+
+        <!-- LEFT: Content -->
+        <div class="hero-content reveal reveal-left">
+          <p class="hero-eyebrow">Welcome to my portfolio</p>
+          <h1 id="hero-name" class="hero-name">Nagham Ali</h1>
+          <p class="hero-role">
+            <span id="typing-role" aria-live="polite"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-desc">Transforming sports performance through data-driven insights, interactive dashboards, and advanced analytics.</p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-accent ripple-btn" download aria-label="Download CV">
+              <i class="fas fa-download" aria-hidden="true"></i> Download CV
+            </a>
+            <a href="#projects" class="btn btn-outline ripple-btn">
+              <i class="fas fa-folder-open" aria-hidden="true"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-ghost ripple-btn">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Contact Me
+            </a>
+          </div>
+        </div>
+
+        <!-- RIGHT: Image Placeholder -->
+        <div class="hero-visual reveal reveal-right">
+          <div class="profile-frame glass glow-border">
+            <div class="profile-image-placeholder" aria-label="Profile photo placeholder">
+              <!-- I will add my image later -->
+        
+              <img src="IMAGES/profile.jpeg" alt="">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <span class="section-tag">Who I Am</span>
+          <h2 id="about-title" class="section-title animated-title">About Me</h2>
+          <div class="title-line"></div>
+        </header>
+
+        <div class="about-grid glass reveal reveal-up">
+          <div class="about-icon-wrap" aria-hidden="true">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="about-text-wrap">
+            <p class="about-text">
+              <i class="fas fa-futbol about-inline-icon" aria-hidden="true"></i>
+              Data Analyst in sports field, helping improve players' abilities, elevate overall performance,
+              and achieve more victories through data-driven insights and advanced analytics.
+            </p>
+            <ul class="about-highlights">
+              <li><i class="fas fa-trophy" aria-hidden="true"></i> Performance Analytics</li>
+              <li><i class="fas fa-chart-bar" aria-hidden="true"></i> Data-Driven Insights</li>
+              <li><i class="fas fa-medal" aria-hidden="true"></i> Sports Excellence</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section id="education" class="section education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <span class="section-tag">Academic Background</span>
+          <h2 id="education-title" class="section-title animated-title">Education</h2>
+          <div class="title-line"></div>
+        </header>
+
+        <div class="edu-timeline">
+          <article id="edu-degree" class="edu-card glass glow-border reveal reveal-up" tabindex="0">
+            <div class="edu-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+            <h3 class="edu-label">Degree</h3>
+            <p class="edu-value">Bachelor's in BIS (Business Information Systems)</p>
+          </article>
+
+          <article id="edu-university" class="edu-card glass glow-border reveal reveal-up" tabindex="0">
+            <div class="edu-icon"><i class="fas fa-university" aria-hidden="true"></i></div>
+            <h3 class="edu-label">University</h3>
+            <p class="edu-value">Banha University</p>
+          </article>
+
+          <article id="edu-gpa" class="edu-card glass glow-border reveal reveal-up" tabindex="0">
+            <div class="edu-icon"><i class="fas fa-star" aria-hidden="true"></i></div>
+            <h3 class="edu-label">GPA</h3>
+            <p class="edu-value"><span id="gpa-counter" data-target="2.67">0</span></p>
+            <div class="gpa-bar"><div class="gpa-fill" data-percent="66.75"></div></div>
+          </article>
+
+          <article id="edu-graduation" class="edu-card glass glow-border reveal reveal-up" tabindex="0">
+            <div class="edu-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></div>
+            <h3 class="edu-label">Graduation</h3>
+            <p class="edu-value">2023 – 2027</p>
+          </article>
+        </div>
+
+        <div class="edu-quick-btns reveal reveal-up" role="group" aria-label="Education quick access">
+          <button class="quick-btn ripple-btn" data-target="edu-degree"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</button>
+          <button class="quick-btn ripple-btn" data-target="edu-university"><i class="fas fa-university" aria-hidden="true"></i> University</button>
+          <button class="quick-btn ripple-btn" data-target="edu-gpa"><i class="fas fa-star" aria-hidden="true"></i> GPA</button>
+          <button class="quick-btn ripple-btn" data-target="edu-graduation"><i class="fas fa-calendar" aria-hidden="true"></i> Graduation</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills" class="section skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <span class="section-tag">Expertise</span>
+          <h2 id="skills-title" class="section-title animated-title">Skills</h2>
+          <div class="title-line"></div>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="skill-logo"><i class="fas fa-palette" aria-hidden="true"></i></div>
+            <h3 class="skill-name">Canva</h3>
+          </article>
+          <article class="skill-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="skill-logo"><i class="fas fa-file-word" aria-hidden="true"></i></div>
+            <h3 class="skill-name">Microsoft Office</h3>
+          </article>
+          <article class="skill-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="skill-logo"><i class="fas fa-handshake" aria-hidden="true"></i></div>
+            <h3 class="skill-name">Soft Skills</h3>
+          </article>
+          <article class="skill-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="skill-logo"><i class="fas fa-chart-pie" aria-hidden="true"></i></div>
+            <h3 class="skill-name">Power BI</h3>
+          </article>
+          <article class="skill-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="skill-logo"><i class="fas fa-film" aria-hidden="true"></i></div>
+            <h3 class="skill-name">Video Editing</h3>
+          </article>
+          <article class="skill-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="skill-logo"><i class="fas fa-database" aria-hidden="true"></i></div>
+            <h3 class="skill-name">SQL</h3>
+          </article>
+          <article class="skill-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="skill-logo"><i class="fab fa-python" aria-hidden="true"></i></div>
+            <h3 class="skill-name">Python</h3>
+          </article>
+          <article class="skill-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="skill-logo"><i class="fas fa-tachometer-alt" aria-hidden="true"></i></div>
+            <h3 class="skill-name">Dashboards</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <span class="section-tag">My Work</span>
+          <h2 id="projects-title" class="section-title animated-title">Projects</h2>
+          <div class="title-line"></div>
+        </header>
+
+        <article class="project-card glass glow-border reveal reveal-up">
+          <div class="project-image-placeholder" aria-label="Project image placeholder">
+            <!-- Project Image -->
+            <img src="IMAGES/project.jpg" alt="">
+          </div>
+          <div class="project-body">
+            <div class="project-row">
+              <span class="project-key">Job Description</span>
+              <span class="project-val">Data Analysis</span>
+            </div>
+            <div class="project-row">
+              <span class="project-key">Company</span>
+              <span class="project-val">NTI</span>
+            </div>
+            <div class="project-detail">
+              <span class="project-key">Project Details</span>
+              <p>Analysis of Indian demographics and creation of a detailed interactive dashboard of results.</p>
+            </div>
+            <div class="project-row">
+              <span class="project-key">Duration</span>
+              <span class="project-val">1st July – 4th July</span>
+            </div>
+            <div class="project-tools-wrap">
+              <span class="project-key">Tools</span>
+              <div class="tool-badges">
+                <span class="tool-badge"><i class="fab fa-python" aria-hidden="true"></i> Python</span>
+                <span class="tool-badge"><i class="fas fa-database" aria-hidden="true"></i> SQL</span>
+                <span class="tool-badge"><i class="fas fa-chart-pie" aria-hidden="true"></i> Power BI</span>
+              </div>
+            </div>
+            <button class="btn btn-accent ripple-btn project-btn">
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i> View Project
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== FEEDBACK ==================== -->
+    <section id="feedback" class="section feedback" aria-labelledby="feedback-title">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <span class="section-tag">Testimonials</span>
+          <h2 id="feedback-title" class="section-title animated-title">Feedback</h2>
+          <div class="title-line"></div>
+        </header>
+
+        <div class="carousel-wrap">
+          <div class="carousel-track" id="carousel-track">
+            <article class="testimonial-card glass glow-border">
+              <div class="testimonial-head">
+                <div class="avatar avatar-female" aria-hidden="true"><i class="fas fa-user"></i></div>
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+              </div>
+              <blockquote>"Excellent analytical skills and professional dashboard design."</blockquote>
+            </article>
+
+            <article class="testimonial-card glass glow-border">
+              <div class="testimonial-head">
+                <div class="avatar avatar-male" aria-hidden="true"><i class="fas fa-user"></i></div>
+                <div class="stars" aria-label="4 out of 5 stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                </div>
+              </div>
+              <blockquote>"Very organized and delivers projects on time."</blockquote>
+            </article>
+
+            <article class="testimonial-card glass glow-border">
+              <div class="testimonial-head">
+                <div class="avatar avatar-male" aria-hidden="true"><i class="fas fa-user"></i></div>
+                <div class="stars" aria-label="4 out of 5 stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                </div>
+              </div>
+              <blockquote>"Great communication and strong technical knowledge."</blockquote>
+            </article>
+
+            <article class="testimonial-card glass glow-border">
+              <div class="testimonial-head">
+                <div class="avatar avatar-male" aria-hidden="true"><i class="fas fa-user"></i></div>
+                <div class="stars" aria-label="4 out of 5 stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                </div>
+              </div>
+              <blockquote>"Amazing Power BI dashboards and data visualization."</blockquote>
+            </article>
+          </div>
+
+          <div class="carousel-controls" aria-label="Testimonial navigation">
+            <button class="carousel-btn ripple-btn" id="carousel-prev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+            <div class="carousel-dots" id="carousel-dots"></div>
+            <button class="carousel-btn ripple-btn" id="carousel-next" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section id="services" class="section services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <span class="section-tag">What I Offer</span>
+          <h2 id="services-title" class="section-title animated-title">Services</h2>
+          <div class="title-line"></div>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="service-icon"><i class="fas fa-paint-brush" aria-hidden="true"></i></div>
+            <h3>Canva Design</h3>
+            <p>Creative visual designs and branded materials with professional polish.</p>
+          </article>
+          <article class="service-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="service-icon"><i class="fas fa-keyboard" aria-hidden="true"></i></div>
+            <h3>Data Entry</h3>
+            <p>Accurate, organized data entry ensuring clean and reliable datasets.</p>
+          </article>
+          <article class="service-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="service-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+            <h3>Dashboard Development</h3>
+            <p>Interactive dashboards that reveal trends and drive smarter decisions.</p>
+          </article>
+          <article class="service-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="service-icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
+            <h3>Predictions</h3>
+            <p>Predictive analytics models to forecast outcomes and optimize performance.</p>
+          </article>
+          <article class="service-card glass glow-border reveal reveal-zoom" tabindex="0">
+            <div class="service-icon"><i class="fas fa-pen-nib" aria-hidden="true"></i></div>
+            <h3>Designs</h3>
+            <p>Custom design solutions tailored to your brand and data storytelling needs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <span class="section-tag">Reach Out</span>
+          <h2 id="contact-title" class="section-title animated-title">Get In Touch</h2>
+          <div class="title-line"></div>
+        </header>
+
+        <div class="contact-grid">
+          <article class="contact-card glass glow-border reveal reveal-up" tabindex="0">
+            <div class="contact-icon whatsapp"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
+            <h3>WhatsApp</h3>
+            <p>01027220290</p>
+            <a href="https://wa.me/201027220290" class="btn btn-accent ripple-btn" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-whatsapp" aria-hidden="true"></i> Message on WhatsApp
+            </a>
+          </article>
+
+          <article class="contact-card glass glow-border reveal reveal-up" tabindex="0">
+            <div class="contact-icon email"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+            <h3>Email</h3>
+            <p>naghamaliii05@gmail.com</p>
+            <a href="mailto:naghamaliii05@gmail.com" class="btn btn-accent ripple-btn">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Email
+            </a>
+          </article>
+
+          <article class="contact-card glass glow-border reveal reveal-up" tabindex="0">
+            <div class="contact-icon linkedin"><i class="fab fa-linkedin-in" aria-hidden="true"></i></div>
+            <h3>LinkedIn</h3>
+            <p>nagham-ali</p>
+            <a href="https://www.linkedin.com/in/nagham-ali-a4a6732a6" class="btn btn-accent ripple-btn" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i> Visit LinkedIn
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3>Nagham Ali</h3>
+        <p>Data Analyst</p>
+      </div>
+      <div class="footer-social" aria-label="Social media">
+        <a href="https://www.linkedin.com/in/nagham-ali-a4a6732a6" class="social-icon ripple-btn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-icon ripple-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-icon ripple-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon ripple-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      </div>
+      <p class="footer-copy">&copy; 2026 All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back To Top -->
+  <button id="back-to-top" class="back-to-top ripple-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
