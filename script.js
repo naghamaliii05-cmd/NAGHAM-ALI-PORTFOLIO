@@ -29,7 +29,7 @@
   const gpaFill = $('.gpa-fill');
 
   /* ==================== CONSTANTS ==================== */
-  const TITLES = ['Data Analyst', 'Sports Data Analyst', 'Dashboard Developer', 'Python Analyst'];
+  const TITLES = ['Data Analyst'];
   const SCROLL_TOP = 320;
   const NAV_HIDE = 80;
 
