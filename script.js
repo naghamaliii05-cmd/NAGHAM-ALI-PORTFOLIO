@@ -178,7 +178,7 @@
   function initGpaAnimation() {
     if (!gpaCounter || !gpaFill) return;
 
-    const target = parseFloat(gpaCounter.dataset.target) || 2.67;
+    const target = 2.85;
     gpaFill.style.setProperty('--percent', gpaFill.dataset.percent + '%');
 
     const observer = new IntersectionObserver((entries) => {
